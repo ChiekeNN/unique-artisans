@@ -36,11 +36,7 @@ export const TRADE_CATEGORIES: TradeCategory[] = [
 ];
 
 export const CAMPUS_ZONES: string[] = [
-  "Abuja Park",
-  "Choba Park",
-  "Delta Park",
-  "Aluu",
-  "Nkpolu",
-  "Rumuolumeni",
-  "UNIPORT Main Campus",
+  "Abuja Campus",
+  "Delta Campus",
+  "Choba Campus",
 ];
