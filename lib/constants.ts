@@ -2,20 +2,14 @@ import type { TradeCategory } from "./types";
 
 export const TRADE_CATEGORIES: TradeCategory[] = [
   "Plumber",
-  "Tailor",
   "Carpenter",
-  "Mechanic",
   "Electrician",
   "AC Technician",
-  "Hairstylist",
   "Painter",
-  "Floor Tiler",
-  "Computer Repair",
-  "Phone Repair",
   "Welder",
   "Generator Technician",
   "Mason",
-  "Shoe Repair",
+  "Floor Tiler",
   "Plasterer",
   "Concrete Worker",
   "Steel Bender",
@@ -34,6 +28,13 @@ export const TRADE_CATEGORIES: TradeCategory[] = [
   "Fumigation & Pest Control",
   "Cleaner",
   "Gardener & Landscaper",
+  "Locksmith",
+  "Interlocking Paver",
+  "Drain Unblocker",
+  "Tree Surgeon",
+  "General Maintenance Technician",
+  "Fire Safety Technician",
+  "Lift & Elevator Technician",
 ];
 
 export const CAMPUS_ZONES: string[] = [

@@ -1,27 +1,19 @@
 import {
-  Hammer, Scissors, Car, Zap, Snowflake, Sparkles, Brush, Wrench,
-  LayoutGrid, Laptop, Smartphone, Flame, BatteryCharging, BrickWall, Footprints,
-  Blinds, Bug, Building2, Columns3, DoorOpen, Droplets, Gem, HardHat, Hexagon, Home, KeyRound, Layers, PaintRoller, ShieldCheck, Sprout, Sun, Trash2, Waves,
+  ArrowUp, BatteryCharging, Blinds, BrickWall, Brush, Bug, Building2, Columns3, DoorOpen, Droplets, FireExtinguisher, Flame, Gem, Grid3x3, Hammer, HardHat, Hexagon, Home, KeyRound, Layers, LayoutGrid, Lock, PaintRoller, Pipette, ShieldCheck, Snowflake, Sprout, Sun, Trash2, TreeDeciduous, Waves, Wrench, Zap,
   type LucideIcon,
 } from "lucide-react";
 import type { ArtisanRole, TradeCategory } from "@/lib/types";
 
 const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
-  Plumber: Wrench,
-  Tailor: Scissors,
-  Carpenter: Hammer,
-  Mechanic: Car,
-  Electrician: Zap,
+  "Plumber": Wrench,
+  "Carpenter": Hammer,
+  "Electrician": Zap,
   "AC Technician": Snowflake,
-  Hairstylist: Sparkles,
-  Painter: Brush,
-  "Floor Tiler": LayoutGrid,
-  "Computer Repair": Laptop,
-  "Phone Repair": Smartphone,
-  Welder: Flame,
+  "Painter": Brush,
+  "Welder": Flame,
   "Generator Technician": BatteryCharging,
-  Mason: BrickWall,
-  "Shoe Repair": Footprints,
+  "Mason": BrickWall,
+  "Floor Tiler": LayoutGrid,
   "Plasterer": Layers,
   "Concrete Worker": HardHat,
   "Steel Bender": Columns3,
@@ -40,6 +32,13 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
   "Fumigation & Pest Control": Bug,
   "Cleaner": Trash2,
   "Gardener & Landscaper": Sprout,
+  "Locksmith": Lock,
+  "Interlocking Paver": Grid3x3,
+  "Drain Unblocker": Pipette,
+  "Tree Surgeon": TreeDeciduous,
+  "General Maintenance Technician": Wrench,
+  "Fire Safety Technician": FireExtinguisher,
+  "Lift & Elevator Technician": ArrowUp,
 };
 
 export function TradeBadge({ trade }: { trade: TradeCategory }) {
