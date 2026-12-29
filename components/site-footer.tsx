@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-20 bg-azure-300 text-navy-900">
+    <footer className="mt-24 bg-azure-300 text-navy-900">
       <div className="crest-stripe h-1.5" aria-hidden />
       <div className="container-app grid gap-10 py-12 sm:grid-cols-[1.4fr_1fr]">
         <div className="flex items-start gap-4">
