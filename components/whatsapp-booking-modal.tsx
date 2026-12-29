@@ -67,12 +67,12 @@ export function WhatsAppBookingModal({ artisanId, artisanName, whatsappNumber, o
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="relative w-full max-w-md rounded-t-3xl bg-white p-6 shadow-2xl sm:rounded-3xl"
+        className="relative w-full max-w-md rounded-t-3xl bg-white p-6 shadow-xl sm:rounded-sm"
       >
         <div className="mb-5 flex items-start justify-between gap-4">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-brand-700">WhatsApp booking</p>
-            <h2 id={titleId} className="font-display text-xl font-bold text-ink-900">
+            <p className="eyebrow">WhatsApp booking</p>
+            <h2 id={titleId} className="font-display text-2xl font-semibold text-navy-800">
               Book {artisanName}
             </h2>
           </div>
@@ -109,7 +109,7 @@ export function WhatsAppBookingModal({ artisanId, artisanName, whatsappNumber, o
           </div>
 
           {error && (
-            <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">
+            <p role="alert" className="rounded-sm bg-red-50 px-4 py-3 text-sm text-red-700">
               {error}
             </p>
           )}

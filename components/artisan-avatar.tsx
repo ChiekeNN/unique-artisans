@@ -19,7 +19,7 @@ export function ArtisanAvatar({
   className?: string;
 }) {
   return (
-    <div className={`${className} shrink-0 overflow-hidden rounded-2xl bg-ink-100`}>
+    <div className={`${className} shrink-0 overflow-hidden rounded-sm bg-ink-100`}>
       <SafeImage
         src={photo}
         alt={`Portrait of ${name}`}

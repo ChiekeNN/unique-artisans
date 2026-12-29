@@ -1,4 +1,4 @@
-import { BadgeCheck, Hammer, Scissors, Car, Zap, Snowflake, Sparkles, Brush, Wrench, type LucideIcon } from "lucide-react";
+import { Hammer, Scissors, Car, Zap, Snowflake, Sparkles, Brush, Wrench, type LucideIcon } from "lucide-react";
 import type { ArtisanRole, TradeCategory } from "@/lib/types";
 
 const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
@@ -15,24 +15,24 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
 export function TradeBadge({ trade }: { trade: TradeCategory }) {
   const Icon = TRADE_ICON[trade];
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full bg-ink-900 px-2.5 py-1 text-xs font-semibold text-white">
+    <span className="tag bg-navy-700 text-paper">
       <Icon className="size-3.5" aria-hidden />
       {trade}
     </span>
   );
 }
 
-/** Blue for verified staff, green for verified students. */
+/** Navy for verified staff, green for verified students — both drawn from the crest. */
 export function VerifiedBadge({ role }: { role: ArtisanRole }) {
   const isStaff = role === "Staff";
   return (
     <span
       className={
-        "inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold " +
-        (isStaff ? "bg-sky-50 text-sky-800 ring-1 ring-sky-200" : "bg-brand-50 text-brand-800 ring-1 ring-brand-200")
+        "tag border " +
+        (isStaff ? "border-navy-200 bg-navy-50 text-navy-700" : "border-brand-200 bg-brand-50 text-brand-800")
       }
     >
-      <BadgeCheck className="size-3.5" aria-hidden />
+      <span aria-hidden className={"size-1.5 " + (isStaff ? "bg-navy-600" : "bg-brand-600")} />
       {isStaff ? "Verified Uniport Staff" : "Verified Uniport Student"}
     </span>
   );

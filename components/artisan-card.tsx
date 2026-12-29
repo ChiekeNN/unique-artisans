@@ -10,14 +10,14 @@ import { WhatsAppBookingButton } from "./whatsapp-booking-button";
 
 export function ArtisanCard({ artisan }: { artisan: Artisan }) {
   return (
-    <article className="card group flex flex-col gap-4 p-5 transition hover:-translate-y-0.5 hover:shadow-md">
+    <article className="card group flex flex-col gap-4 p-5 transition ">
       <div className="flex items-start gap-4">
         <ArtisanAvatar name={artisan.name} photo={artisan.photo} />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
             <TradeBadge trade={artisan.trade} />
           </div>
-          <h3 className="mt-2 truncate font-display text-lg font-bold text-ink-900">
+          <h3 className="mt-2 truncate font-display text-xl font-semibold text-navy-800">
             <Link href={`/artisans/${artisan.id}`} className="after:absolute after:inset-0 focus-visible:outline-none">
               {artisan.name}
             </Link>

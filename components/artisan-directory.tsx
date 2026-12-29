@@ -70,7 +70,7 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
               </select>
             </div>
             <div className="flex items-end">
-              <label className="flex h-[46px] w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-ink-200 bg-white px-4 text-sm font-semibold text-ink-800 shadow-sm">
+              <label className="flex h-[46px] w-full cursor-pointer items-center justify-between gap-3 rounded-sm border border-ink-200 bg-white px-4 text-sm font-semibold text-ink-800 shadow-sm">
                 Available today
                 <span className="relative inline-flex">
                   <input
@@ -79,8 +79,8 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
                     checked={availableToday}
                     onChange={(e) => setAvailableToday(e.target.checked)}
                   />
-                  <span className="h-6 w-11 rounded-full bg-ink-200 transition peer-checked:bg-brand-600 peer-focus-visible:ring-2 peer-focus-visible:ring-brand-300" />
-                  <span className="absolute left-0.5 top-0.5 size-5 rounded-full bg-white shadow transition peer-checked:translate-x-5" />
+                  <span className="h-6 w-11 rounded-sm bg-ink-200 transition peer-checked:bg-brand-600 peer-focus-visible:ring-2 peer-focus-visible:ring-brand-300" />
+                  <span className="absolute left-0.5 top-0.5 size-5 rounded-sm bg-white shadow transition peer-checked:translate-x-5" />
                 </span>
               </label>
             </div>
@@ -89,7 +89,7 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
       </div>
 
       <div className="container-app !px-0 mt-6 flex items-center justify-between">
-        <h2 id="directory-heading" className="font-display text-xl font-bold text-ink-900">
+        <h2 id="directory-heading" className="font-display text-2xl font-semibold text-navy-800">
           {visible.length} artisan{visible.length === 1 ? "" : "s"} found
         </h2>
         {activeFilters > 0 && (
@@ -111,7 +111,7 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
         <div className="container-app !px-0 mt-10">
           <div className="card flex flex-col items-center gap-3 px-6 py-12 text-center">
             <SearchX className="size-10 text-ink-300" aria-hidden />
-            <p className="font-display text-lg font-bold text-ink-900">No artisans match these filters</p>
+            <p className="font-display text-xl font-semibold text-navy-800">No artisans match these filters</p>
             <p className="max-w-sm text-sm text-ink-500">Try a different trade or campus location, or clear the filters.</p>
             <button type="button" onClick={reset} className="btn-secondary mt-2">Clear filters</button>
           </div>

@@ -94,7 +94,7 @@ export function JoinForm() {
         <legend className="label">Role</legend>
         <div className="grid grid-cols-2 gap-2">
           {(["Staff", "Student"] as const).map((r) => (
-            <label key={r} className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-ink-200 px-3 py-3 text-sm font-semibold text-ink-700 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-800">
+            <label key={r} className="flex cursor-pointer items-center justify-center gap-2 rounded-sm border border-ink-200 px-3 py-3 text-sm font-semibold text-ink-700 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50 has-[:checked]:text-brand-800">
               <input
                 type="radio"
                 name="role"
@@ -139,7 +139,7 @@ export function JoinForm() {
 
       <div className="sm:col-span-2">
         <label htmlFor="id-file" className="label">Upload Staff ID or Student/Matric ID (Private — Admin Verification Only)</label>
-        <label htmlFor="id-file" className="flex cursor-pointer flex-col items-center gap-2 rounded-xl border-2 border-dashed border-ink-200 bg-ink-50 px-4 py-6 text-center transition hover:border-brand-400 hover:bg-brand-50/50">
+        <label htmlFor="id-file" className="flex cursor-pointer flex-col items-center gap-2 rounded-sm border-2 border-dashed border-ink-200 bg-ink-50 px-4 py-6 text-center transition hover:border-brand-400 hover:bg-brand-50/50">
           <Upload className="size-6 text-ink-400" aria-hidden />
           <span className="text-sm font-semibold text-ink-800">{file ? file.name : "Choose a PDF or image"}</span>
           <span className="text-xs text-ink-500">JPG, PNG or PDF, up to 5 MB. Never shown publicly.</span>
