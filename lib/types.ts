@@ -3,20 +3,14 @@
 
 export type TradeCategory =
   | "Plumber"
-  | "Tailor"
   | "Carpenter"
-  | "Mechanic"
   | "Electrician"
   | "AC Technician"
-  | "Hairstylist"
   | "Painter"
-  | "Floor Tiler"
-  | "Computer Repair"
-  | "Phone Repair"
   | "Welder"
   | "Generator Technician"
   | "Mason"
-  | "Shoe Repair"
+  | "Floor Tiler"
   | "Plasterer"
   | "Concrete Worker"
   | "Steel Bender"
@@ -34,7 +28,14 @@ export type TradeCategory =
   | "Estate Caretaker"
   | "Fumigation & Pest Control"
   | "Cleaner"
-  | "Gardener & Landscaper";
+  | "Gardener & Landscaper"
+  | "Locksmith"
+  | "Interlocking Paver"
+  | "Drain Unblocker"
+  | "Tree Surgeon"
+  | "General Maintenance Technician"
+  | "Fire Safety Technician"
+  | "Lift & Elevator Technician";
 
 export type ArtisanRole = "Staff" | "Student";
 
