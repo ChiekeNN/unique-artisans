@@ -1,5 +1,5 @@
 import {
-  ArrowUp, BatteryCharging, Blinds, BrickWall, Brush, Bug, Building2, Columns3, DoorOpen, Droplets, FireExtinguisher, Flame, Gem, Grid3x3, Hammer, HardHat, Hexagon, Home, KeyRound, Layers, LayoutGrid, Lock, PaintRoller, Pipette, ShieldCheck, Snowflake, Sprout, Sun, Trash2, TreeDeciduous, Waves, Wrench, Zap,
+  BatteryCharging, Blinds, BrickWall, Brush, Bug, Building2, Columns3, DoorOpen, Droplets, FireExtinguisher, Flame, Gem, Grid3x3, Hammer, HardHat, Hexagon, Home, Layers, LayoutGrid, Lock, PaintRoller, Pipette, ShieldCheck, Snowflake, Sprout, Sun, Trash2, TreeDeciduous, Waves, Wrench, Zap,
   type LucideIcon,
 } from "lucide-react";
 import type { ArtisanRole, TradeCategory } from "@/lib/types";
@@ -28,7 +28,6 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
   "Borehole & Pump Installer": Droplets,
   "Septic Tank Builder": Waves,
   "CCTV & Security Installer": ShieldCheck,
-  "Estate Caretaker": KeyRound,
   "Fumigation & Pest Control": Bug,
   "Cleaner": Trash2,
   "Gardener & Landscaper": Sprout,
@@ -38,7 +37,6 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
   "Tree Surgeon": TreeDeciduous,
   "General Maintenance Technician": Wrench,
   "Fire Safety Technician": FireExtinguisher,
-  "Lift & Elevator Technician": ArrowUp,
 };
 
 export function TradeBadge({ trade }: { trade: TradeCategory }) {
