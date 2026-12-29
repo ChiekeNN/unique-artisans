@@ -9,6 +9,13 @@ export const TRADE_CATEGORIES: TradeCategory[] = [
   "AC Technician",
   "Hairstylist",
   "Painter",
+  "Floor Tiler",
+  "Computer Repair",
+  "Phone Repair",
+  "Welder",
+  "Generator Technician",
+  "Mason",
+  "Shoe Repair",
 ];
 
 export const CAMPUS_ZONES: string[] = [

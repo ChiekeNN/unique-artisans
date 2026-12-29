@@ -2,6 +2,9 @@ import { ImageOff } from "lucide-react";
 import { SafeImage } from "./safe-image";
 
 export function PortfolioGallery({ images, name }: { images: string[]; name: string }) {
+  if (images.length === 0) {
+    return <p className="text-sm text-ink-500">No portfolio photos yet.</p>;
+  }
   return (
     <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
       {images.map((src, i) => (

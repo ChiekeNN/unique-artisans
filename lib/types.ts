@@ -9,7 +9,14 @@ export type TradeCategory =
   | "Electrician"
   | "AC Technician"
   | "Hairstylist"
-  | "Painter";
+  | "Painter"
+  | "Floor Tiler"
+  | "Computer Repair"
+  | "Phone Repair"
+  | "Welder"
+  | "Generator Technician"
+  | "Mason"
+  | "Shoe Repair";
 
 export type ArtisanRole = "Staff" | "Student";
 
