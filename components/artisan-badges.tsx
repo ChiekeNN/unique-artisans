@@ -1,4 +1,8 @@
-import { Hammer, Scissors, Car, Zap, Snowflake, Sparkles, Brush, Wrench, type LucideIcon } from "lucide-react";
+import {
+  Hammer, Scissors, Car, Zap, Snowflake, Sparkles, Brush, Wrench,
+  LayoutGrid, Laptop, Smartphone, Flame, BatteryCharging, BrickWall, Footprints,
+  type LucideIcon,
+} from "lucide-react";
 import type { ArtisanRole, TradeCategory } from "@/lib/types";
 
 const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
@@ -10,6 +14,13 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
   "AC Technician": Snowflake,
   Hairstylist: Sparkles,
   Painter: Brush,
+  "Floor Tiler": LayoutGrid,
+  "Computer Repair": Laptop,
+  "Phone Repair": Smartphone,
+  Welder: Flame,
+  "Generator Technician": BatteryCharging,
+  Mason: BrickWall,
+  "Shoe Repair": Footprints,
 };
 
 export function TradeBadge({ trade }: { trade: TradeCategory }) {
