@@ -106,23 +106,24 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-azure-300 bg-azure-300 px-5 py-3 text-sm font-bold tracking-wide text-navy-900 transition hover:bg-azure-400 hover:border-azure-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-crest disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-azure-300 bg-azure-300 px-5 py-3 text-sm font-bold text-navy-900 transition-colors hover:border-azure-400 hover:bg-azure-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azure-600 disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-800 bg-transparent px-5 py-3 text-sm font-bold tracking-wide text-navy-800 transition hover:bg-azure-100;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-navy-800 bg-transparent px-5 py-3 text-sm font-bold text-navy-800 transition-colors hover:bg-azure-100;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm px-3 py-2 text-sm font-semibold text-ink-700 transition hover:bg-ink-100 hover:text-ink-900;
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-ink-700 transition-colors hover:bg-azure-100 hover:text-navy-800;
   }
 
+  /* Flat white panel with a hairline border; lifts a little on hover. */
   .card {
-    @apply rounded-sm border border-rule bg-white;
+    @apply rounded-xl border border-rule bg-white transition-colors hover:border-azure-400;
   }
 
   .input {
-    @apply w-full rounded-sm border border-ink-300 bg-white px-4 py-3 text-base text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-azure-600 focus:ring-2 focus:ring-azure-300;
+    @apply w-full rounded-lg border border-ink-300 bg-white px-4 py-3 text-base text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-azure-600 focus:ring-2 focus:ring-azure-300;
   }
 
   .label {
@@ -130,10 +131,10 @@
   }
 
   .eyebrow {
-    @apply text-xs font-bold uppercase tracking-[0.18em] text-navy-700;
+    @apply text-xs font-bold uppercase tracking-[0.16em] text-navy-700;
   }
 
   .tag {
-    @apply inline-flex items-center gap-1.5 rounded-[2px] px-2 py-1 text-[11px] font-bold uppercase tracking-wider;
+    @apply inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[11px] font-bold uppercase tracking-wider;
   }
 }

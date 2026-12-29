@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-30 bg-paper/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-30 bg-white">
       <div className="crest-stripe h-1.5" aria-hidden />
       <div className="border-b border-rule">
         <div className="container-app flex h-16 items-center justify-between gap-4">

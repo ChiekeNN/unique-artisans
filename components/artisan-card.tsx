@@ -10,7 +10,7 @@ import { WhatsAppBookingButton } from "./whatsapp-booking-button";
 
 export function ArtisanCard({ artisan }: { artisan: Artisan }) {
   return (
-    <article className="card group flex flex-col gap-4 p-5 transition ">
+    <article className="card group flex flex-col gap-5 p-6 transition-colors">
       <div className="flex items-start gap-4">
         <ArtisanAvatar name={artisan.name} photo={artisan.photo} />
         <div className="min-w-0 flex-1">
