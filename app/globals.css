@@ -24,7 +24,20 @@
   --color-brand-900: #053a20;
   --color-brand-950: #021f11;
 
-  /* Crest navy — primary ink for headings, hero and dark UI. */
+  /* Platform blue — #8ED1FC is the base step (300). Used for surfaces. */
+  --color-azure-50: #f2fbfe;
+  --color-azure-100: #e2f6fd;
+  --color-azure-200: #c4ebfb;
+  --color-azure-300: #8ed1fc;
+  --color-azure-400: #6cc0f0;
+  --color-azure-500: #4aaee3;
+  --color-azure-600: #2b92c9;
+  --color-azure-700: #1c749f;
+  --color-azure-800: #155a7c;
+  --color-azure-900: #0f4259;
+  --color-azure-950: #082a3b;
+
+  /* Crest navy — deep ink for headings and text. */
   --color-navy-50: #eeeef8;
   --color-navy-100: #d7d7ee;
   --color-navy-200: #afafdc;
@@ -73,7 +86,7 @@
     @apply bg-gold-soft text-navy-900;
   }
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-sky-crest;
+    @apply outline-2 outline-offset-2 outline-azure-600;
   }
 }
 
@@ -82,22 +95,22 @@
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
-  /* Crest stripe: green / white / navy band, echoing the Nigerian flag tie. */
+  /* Crest stripe: green / paper / platform blue band, echoing the Nigerian flag tie. */
   .crest-stripe {
     background: linear-gradient(
       to right,
       var(--color-brand-500) 0 33.333%,
       var(--color-paper) 33.333% 66.666%,
-      var(--color-navy-600) 66.666% 100%
+      var(--color-azure-300) 66.666% 100%
     );
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-600 bg-navy-600 px-5 py-3 text-sm font-bold tracking-wide text-paper transition hover:bg-navy-700 hover:border-navy-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-crest disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-azure-300 bg-azure-300 px-5 py-3 text-sm font-bold tracking-wide text-navy-900 transition hover:bg-azure-400 hover:border-azure-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-crest disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-600 bg-transparent px-5 py-3 text-sm font-bold tracking-wide text-navy-700 transition hover:bg-navy-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-800 bg-transparent px-5 py-3 text-sm font-bold tracking-wide text-navy-800 transition hover:bg-azure-100;
   }
 
   .btn-ghost {
@@ -109,7 +122,7 @@
   }
 
   .input {
-    @apply w-full rounded-sm border border-ink-300 bg-white px-4 py-3 text-base text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-navy-600 focus:ring-2 focus:ring-sky-crest/30;
+    @apply w-full rounded-sm border border-ink-300 bg-white px-4 py-3 text-base text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-azure-600 focus:ring-2 focus:ring-azure-300;
   }
 
   .label {

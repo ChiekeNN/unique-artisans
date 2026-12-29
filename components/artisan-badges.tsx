@@ -15,7 +15,7 @@ const TRADE_ICON: Record<TradeCategory, LucideIcon> = {
 export function TradeBadge({ trade }: { trade: TradeCategory }) {
   const Icon = TRADE_ICON[trade];
   return (
-    <span className="tag bg-navy-700 text-paper">
+    <span className="tag bg-azure-300 text-navy-900">
       <Icon className="size-3.5" aria-hidden />
       {trade}
     </span>
@@ -29,10 +29,10 @@ export function VerifiedBadge({ role }: { role: ArtisanRole }) {
     <span
       className={
         "tag border " +
-        (isStaff ? "border-navy-200 bg-navy-50 text-navy-700" : "border-brand-200 bg-brand-50 text-brand-800")
+        (isStaff ? "border-azure-400 bg-azure-100 text-navy-800" : "border-brand-200 bg-brand-50 text-brand-800")
       }
     >
-      <span aria-hidden className={"size-1.5 " + (isStaff ? "bg-navy-600" : "bg-brand-600")} />
+      <span aria-hidden className={"size-1.5 " + (isStaff ? "bg-azure-600" : "bg-brand-600")} />
       {isStaff ? "Verified Uniport Staff" : "Verified Uniport Student"}
     </span>
   );
