@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     default: "Unique Artisans — Verified Uniport Artisans",
     template: "%s · Unique Artisans",
   },
+  icons: { icon: "/uniport-logo.png", apple: "/uniport-logo.png" },
   description:
     "Find and book vetted University of Port Harcourt staff and student artisans directly via WhatsApp.",
 };

@@ -5,7 +5,11 @@ export function SiteFooter() {
     <footer className="mt-16 border-t border-ink-100 bg-ink-50">
       <div className="container-app flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="font-display text-base font-bold text-ink-900">Unique Artisans</p>
+          <div className="flex items-center gap-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/uniport-logo.png" alt="University of Port Harcourt crest" width={40} height={40} className="size-10 object-contain" />
+            <p className="font-display text-base font-bold text-ink-900">Unique Artisans</p>
+          </div>
           <p className="mt-1 max-w-md text-sm text-ink-500">
             A community directory for University of Port Harcourt staff and students. Artisans
             are reviewed before listing; bookings happen directly on WhatsApp.
