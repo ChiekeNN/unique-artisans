@@ -48,7 +48,7 @@ export default async function ArtisanProfilePage({ params }: Props) {
                 <TradeBadge trade={artisan.trade} />
                 <VerifiedBadge role={artisan.role} />
               </div>
-              <h1 className="font-display text-3xl font-bold tracking-tight text-ink-950 sm:text-4xl">{artisan.name}</h1>
+              <h1 className="font-display text-4xl font-semibold tracking-tight text-navy-800 sm:text-5xl">{artisan.name}</h1>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-600">
                 <Rating value={artisan.rating} count={artisan.reviewsCount} />
                 <span>{artisan.zone}</span>
@@ -59,14 +59,14 @@ export default async function ArtisanProfilePage({ params }: Props) {
 
           {/* About + details */}
           <section aria-labelledby="about" className="space-y-4">
-            <h2 id="about" className="font-display text-xl font-bold text-ink-900">About</h2>
+            <h2 id="about" className="font-display text-2xl font-semibold text-navy-800">About</h2>
             <p className="max-w-prose leading-relaxed text-ink-700">{artisan.bio}</p>
             <dl className="grid gap-4 sm:grid-cols-3">
               <div className="card p-5">
                 <dt className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-500">
                   <Wallet className="size-4" aria-hidden /> Price range
                 </dt>
-                <dd className="mt-2 font-display text-lg font-bold text-ink-900">
+                <dd className="mt-2 font-display text-xl font-semibold text-navy-800">
                   {formatNaira(artisan.priceRange.min)} – {formatNaira(artisan.priceRange.max)}
                 </dd>
                 <p className="mt-1 text-xs text-ink-500">Inspection / call-out from {formatNaira(artisan.startingFee)}</p>
@@ -90,14 +90,14 @@ export default async function ArtisanProfilePage({ params }: Props) {
 
           {/* Portfolio */}
           <section aria-labelledby="portfolio" className="space-y-4">
-            <h2 id="portfolio" className="font-display text-xl font-bold text-ink-900">Portfolio</h2>
+            <h2 id="portfolio" className="font-display text-2xl font-semibold text-navy-800">Portfolio</h2>
             <PortfolioGallery images={artisan.portfolio} name={artisan.name} />
           </section>
 
           {/* Reviews */}
           <section aria-labelledby="reviews" className="space-y-4">
             <div className="flex items-center justify-between">
-              <h2 id="reviews" className="font-display text-xl font-bold text-ink-900">
+              <h2 id="reviews" className="font-display text-2xl font-semibold text-navy-800">
                 Reviews <span className="font-normal text-ink-500">({artisan.reviewsCount})</span>
               </h2>
             </div>
@@ -133,7 +133,7 @@ export default async function ArtisanProfilePage({ params }: Props) {
           <div className="card space-y-4 p-6">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">Starting from</p>
-              <p className="font-display text-3xl font-bold text-ink-950">{formatNaira(artisan.startingFee)}</p>
+              <p className="font-display text-3xl font-semibold text-navy-800">{formatNaira(artisan.startingFee)}</p>
             </div>
             <WhatsAppBookingButton
               artisanId={artisan.id}

@@ -2,27 +2,30 @@ import Link from "next/link";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-16 border-t border-ink-100 bg-ink-50">
-      <div className="container-app flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <div className="flex items-center gap-3">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/uniport-logo.png" alt="University of Port Harcourt crest" width={40} height={40} className="size-10 object-contain" />
-            <p className="font-display text-base font-bold text-ink-900">Unique Artisans</p>
+    <footer className="mt-20 bg-navy-800 text-navy-100">
+      <div className="crest-stripe h-1.5" aria-hidden />
+      <div className="container-app grid gap-10 py-12 sm:grid-cols-[1.4fr_1fr]">
+        <div className="flex items-start gap-4">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/uniport-logo.png" alt="University of Port Harcourt crest" width={56} height={56} className="size-14 shrink-0 object-contain" />
+          <div>
+            <p className="font-display text-2xl font-semibold text-paper">Unique Artisans</p>
+            <p className="mt-2 max-w-md text-sm leading-relaxed text-navy-200">
+              A community directory for University of Port Harcourt staff and students. Artisans are
+              reviewed before listing; bookings happen directly on WhatsApp.
+            </p>
           </div>
-          <p className="mt-1 max-w-md text-sm text-ink-500">
-            A community directory for University of Port Harcourt staff and students. Artisans
-            are reviewed before listing; bookings happen directly on WhatsApp.
-          </p>
         </div>
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-ink-600">
-          <Link href="/" className="hover:text-ink-900">Directory</Link>
-          <Link href="/join" className="hover:text-ink-900">Join as an artisan</Link>
-          <Link href="/admin" className="hover:text-ink-900">Admin</Link>
-        </div>
+        <nav className="flex flex-col gap-2 text-sm font-semibold sm:items-end" aria-label="Footer">
+          <Link href="/" className="hover:text-gold">Directory</Link>
+          <Link href="/join" className="hover:text-gold">Join as an artisan</Link>
+          <Link href="/admin" className="hover:text-gold">Admin</Link>
+        </nav>
       </div>
-      <div className="container-app pb-8 text-xs text-ink-400">
-        © {new Date().getFullYear()} Unique Artisans · Port Harcourt, Rivers State, Nigeria
+      <div className="border-t border-navy-600">
+        <div className="container-app py-5 text-xs text-navy-300">
+          © {new Date().getFullYear()} Unique Artisans · For enlightenment and self-reliance · Port Harcourt, Rivers State, Nigeria
+        </div>
       </div>
     </footer>
   );

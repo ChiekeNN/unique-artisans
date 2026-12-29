@@ -63,7 +63,7 @@ export function AdminDashboard() {
   return (
     <div className="space-y-8">
       <header>
-        <p className="text-xs font-semibold uppercase tracking-wider text-brand-700">Admin</p>
+        <p className="eyebrow">Admin</p>
         <h1 className="mt-1 font-display text-3xl font-bold tracking-tight text-ink-950">Artisan dashboard</h1>
         <p className="mt-1 text-sm text-ink-500">Mock data. Changes reset on reload until Supabase is connected.</p>
       </header>
@@ -77,7 +77,7 @@ export function AdminDashboard() {
 
       {/* Applications */}
       <section aria-labelledby="apps" className="space-y-3">
-        <h2 id="apps" className="font-display text-xl font-bold text-ink-900">Pending applications</h2>
+        <h2 id="apps" className="font-display text-2xl font-semibold text-navy-800">Pending applications</h2>
         <div className="card overflow-x-auto">
           <table className="w-full min-w-[720px] text-left text-sm">
             <thead className="border-b border-ink-100 bg-ink-50 text-xs uppercase tracking-wide text-ink-500">
@@ -125,7 +125,7 @@ export function AdminDashboard() {
 
       {/* Artisans + status toggle */}
       <section aria-labelledby="roster" className="space-y-3">
-        <h2 id="roster" className="font-display text-xl font-bold text-ink-900">Artisan roster</h2>
+        <h2 id="roster" className="font-display text-2xl font-semibold text-navy-800">Artisan roster</h2>
         <div className="card overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead className="border-b border-ink-100 bg-ink-50 text-xs uppercase tracking-wide text-ink-500">
@@ -147,7 +147,7 @@ export function AdminDashboard() {
                   <td className="px-4 py-3"><VerifiedBadge role={a.role} /></td>
                   <td className="px-4 py-3 text-ink-600">{a.zone}</td>
                   <td className="px-4 py-3">
-                    <span className={"rounded-full px-2.5 py-1 text-xs font-semibold " + (a.status === "active" ? "bg-brand-50 text-brand-800" : "bg-red-50 text-red-700")}>
+                    <span className={"rounded-sm px-2.5 py-1 text-xs font-semibold " + (a.status === "active" ? "bg-brand-50 text-brand-800" : "bg-red-50 text-red-700")}>
                       {a.status === "active" ? "Active" : "Suspended"}
                     </span>
                   </td>
@@ -176,7 +176,7 @@ export function AdminDashboard() {
 function SummaryCard({ icon, label, value }: { icon: React.ReactNode; label: string; value: number }) {
   return (
     <div className="card flex items-center gap-4 p-5">
-      <span className="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-700">{icon}</span>
+      <span className="grid size-11 place-items-center rounded-sm bg-brand-50 text-brand-700">{icon}</span>
       <div>
         <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">{label}</p>
         <p className="font-display text-2xl font-bold text-ink-950">{value}</p>

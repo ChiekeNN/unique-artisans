@@ -1,28 +1,38 @@
-import { ShieldCheck, MessageCircle, Users } from "lucide-react";
-
 export function Hero() {
+  const points = [
+    "Every artisan is checked against a Uniport staff or matric record before listing.",
+    "No app to install. Describe the job, and the conversation happens on WhatsApp.",
+    "Staff and students listed side by side, with campus zones and starting fees shown.",
+  ];
   return (
-    <section className="relative overflow-hidden border-b border-ink-100 bg-gradient-to-b from-brand-50/70 to-white">
-      <div className="container-app py-10 sm:py-14">
-        <p className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-brand-800 shadow-sm ring-1 ring-brand-100">
-          <ShieldCheck className="size-3.5" aria-hidden /> Uniport community only
-        </p>
-        <h1 className="mt-4 max-w-2xl font-display text-3xl font-bold leading-tight tracking-tight text-ink-950 sm:text-5xl">
-          Verified Uniport Staff &amp; Student Artisans — <span className="text-brand-700">Book Directly via WhatsApp</span>
-        </h1>
-        <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-600 sm:text-lg">
-          Find a plumber, tailor, electrician or mechanic from your own campus community. Every
-          artisan is checked against their Uniport staff or matric record before listing.
-        </p>
-        <ul className="mt-6 grid gap-3 text-sm text-ink-700 sm:grid-cols-3">
-          <li className="flex items-center gap-2"><ShieldCheck className="size-4 text-brand-600" aria-hidden /> ID-verified before listing</li>
-          <li className="flex items-center gap-2"><MessageCircle className="size-4 text-brand-600" aria-hidden /> Chat on WhatsApp, no app to install</li>
-          <li className="flex items-center gap-2"><Users className="size-4 text-brand-600" aria-hidden /> Staff and students, side by side</li>
-        </ul>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <a href="#directory" className="btn-primary">Browse artisans</a>
-          <a href="/join" className="btn-secondary">Offer your skills</a>
+    <section className="relative overflow-hidden bg-navy-700 text-paper">
+      <div className="crest-stripe absolute inset-x-0 top-0 h-1.5" aria-hidden />
+      <div className="container-app grid gap-10 py-12 sm:py-16 lg:grid-cols-[1.25fr_1fr] lg:items-end">
+        <div>
+          <p className="eyebrow !text-gold">Uniport community directory</p>
+          <h1 className="mt-4 font-display text-4xl font-semibold leading-[1.05] tracking-tight text-paper sm:text-6xl">
+            Verified Uniport Staff &amp; Student Artisans
+          </h1>
+          <p className="mt-5 max-w-xl font-display text-xl italic leading-snug text-navy-100 sm:text-2xl">
+            Book directly via WhatsApp.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="#directory" className="btn-primary !border-gold !bg-gold !text-navy-900 hover:!bg-gold-soft hover:!border-gold-soft">
+              Browse artisans
+            </a>
+            <a href="/join" className="btn-secondary !border-navy-200 !text-paper hover:!bg-navy-600">
+              Offer your skills
+            </a>
+          </div>
         </div>
+        <ol className="space-y-4 border-t border-navy-400 pt-6 text-sm leading-relaxed text-navy-100">
+          {points.map((p, i) => (
+            <li key={p} className="grid grid-cols-[2.25rem_1fr] gap-3">
+              <span className="font-display text-2xl leading-none text-gold">0{i + 1}</span>
+              <span>{p}</span>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );

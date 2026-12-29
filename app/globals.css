@@ -1,40 +1,61 @@
 @import "tailwindcss";
 
+/*
+ * Unique Artisans — derived from the Uniport crest.
+ *   navy   #303080  (shield band, sea)
+ *   sky    #00a0e0  (sky, sails)
+ *   green  #009040  (top band)
+ *   gold   #f2b200  (sun, used sparingly)
+ * Typography: Fraunces (editorial display serif) + Atkinson Hyperlegible Next (body).
+ */
 @theme {
-  --font-display: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Public Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, sans-serif;
 
-  /* Brand — trustworthy emerald */
-  --color-brand-50: #ecfdf3;
-  --color-brand-100: #d1fadf;
-  --color-brand-200: #a6f4c5;
-  --color-brand-300: #6ce9a6;
-  --color-brand-400: #32d583;
-  --color-brand-500: #12b76a;
-  --color-brand-600: #039855;
-  --color-brand-700: #027a48;
-  --color-brand-800: #05603a;
-  --color-brand-900: #054f31;
-  --color-brand-950: #053321;
+  --color-brand-50: #eef7f2;
+  --color-brand-100: #d3eadc;
+  --color-brand-200: #a9d7bb;
+  --color-brand-300: #6dbb8c;
+  --color-brand-400: #30a062;
+  --color-brand-500: #009040;
+  --color-brand-600: #00743a;
+  --color-brand-700: #005c2e;
+  --color-brand-800: #044a27;
+  --color-brand-900: #053a20;
+  --color-brand-950: #021f11;
 
-  /* Accent — warm amber/gold */
-  --color-accent-300: #fcd34d;
-  --color-accent-400: #fbbf24;
-  --color-accent-500: #f59e0b;
-  --color-accent-600: #d97706;
+  /* Crest navy — primary ink for headings, hero and dark UI. */
+  --color-navy-50: #eeeef8;
+  --color-navy-100: #d7d7ee;
+  --color-navy-200: #afafdc;
+  --color-navy-300: #8080c4;
+  --color-navy-400: #5a5ab0;
+  --color-navy-500: #41418f;
+  --color-navy-600: #303080;
+  --color-navy-700: #272766;
+  --color-navy-800: #1e1e50;
+  --color-navy-900: #16163a;
+  --color-navy-950: #0c0c22;
 
-  /* Ink — neutral scale */
-  --color-ink-50: #f8fafc;
-  --color-ink-100: #f1f5f9;
-  --color-ink-200: #e2e8f0;
-  --color-ink-300: #cbd5e1;
-  --color-ink-400: #94a3b8;
-  --color-ink-500: #64748b;
-  --color-ink-600: #475569;
-  --color-ink-700: #334155;
-  --color-ink-800: #1e293b;
-  --color-ink-900: #0f172a;
-  --color-ink-950: #020617;
+  --color-sky-crest: #00a0e0;
+  --color-sky-soft: #e6f5fc;
+  --color-gold: #f2b200;
+  --color-gold-soft: #fdf3d2;
+
+  /* Warm paper neutrals instead of cold slate. */
+  --color-paper: #fbfaf6;
+  --color-rule: #dcd8cc;
+  --color-ink-50: #f7f6f1;
+  --color-ink-100: #efede6;
+  --color-ink-200: #dcd8cc;
+  --color-ink-300: #bdb8a9;
+  --color-ink-400: #8c8775;
+  --color-ink-500: #6b6758;
+  --color-ink-600: #524f43;
+  --color-ink-700: #3d3b32;
+  --color-ink-800: #2a2922;
+  --color-ink-900: #1a1a16;
+  --color-ink-950: #0c0c0a;
 }
 
 @layer base {
@@ -42,10 +63,17 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-white text-ink-900 antialiased;
+    @apply bg-paper text-ink-900 antialiased;
+    font-feature-settings: "kern", "liga";
+  }
+  h1, h2, h3 {
+    font-variation-settings: "SOFT" 30, "WONK" 0;
   }
   ::selection {
-    @apply bg-brand-200 text-brand-900;
+    @apply bg-gold-soft text-navy-900;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-sky-crest;
   }
 }
 
@@ -54,31 +82,45 @@
     @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
+  /* Crest stripe: green / white / navy band, echoing the Nigerian flag tie. */
+  .crest-stripe {
+    background: linear-gradient(
+      to right,
+      var(--color-brand-500) 0 33.333%,
+      var(--color-paper) 33.333% 66.666%,
+      var(--color-navy-600) 66.666% 100%
+    );
+  }
+
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-600 bg-navy-600 px-5 py-3 text-sm font-bold tracking-wide text-paper transition hover:bg-navy-700 hover:border-navy-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-crest disabled:cursor-not-allowed disabled:opacity-50;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-200 bg-white px-5 py-3 text-sm font-semibold text-ink-800 transition hover:bg-ink-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-600 bg-transparent px-5 py-3 text-sm font-bold tracking-wide text-navy-700 transition hover:bg-navy-50;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-semibold text-ink-600 transition hover:bg-ink-100 hover:text-ink-900;
+    @apply inline-flex items-center justify-center gap-2 rounded-sm px-3 py-2 text-sm font-semibold text-ink-700 transition hover:bg-ink-100 hover:text-ink-900;
   }
 
   .card {
-    @apply rounded-2xl border border-ink-100 bg-white shadow-sm;
+    @apply rounded-sm border border-rule bg-white;
   }
 
   .input {
-    @apply w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-sm text-ink-900 shadow-sm outline-none transition placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+    @apply w-full rounded-sm border border-ink-300 bg-white px-4 py-3 text-base text-ink-900 outline-none transition placeholder:text-ink-400 focus:border-navy-600 focus:ring-2 focus:ring-sky-crest/30;
   }
 
   .label {
-    @apply mb-1.5 block text-sm font-semibold text-ink-800;
+    @apply mb-1.5 block text-sm font-bold text-ink-800;
   }
 
-  .chip {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1.5 text-xs font-medium text-ink-600;
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-brand-700;
+  }
+
+  .tag {
+    @apply inline-flex items-center gap-1.5 rounded-[2px] px-2 py-1 text-[11px] font-bold uppercase tracking-wider;
   }
 }
