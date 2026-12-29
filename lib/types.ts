@@ -16,7 +16,25 @@ export type TradeCategory =
   | "Welder"
   | "Generator Technician"
   | "Mason"
-  | "Shoe Repair";
+  | "Shoe Repair"
+  | "Plasterer"
+  | "Concrete Worker"
+  | "Steel Bender"
+  | "Scaffolder"
+  | "Roofer"
+  | "POP Ceiling Installer"
+  | "Glass & Aluminium Fitter"
+  | "Terrazzo & Marble Fixer"
+  | "Wallpaper & Decor Finisher"
+  | "Interior Fitter"
+  | "Solar & Inverter Installer"
+  | "Borehole & Pump Installer"
+  | "Septic Tank Builder"
+  | "CCTV & Security Installer"
+  | "Estate Caretaker"
+  | "Fumigation & Pest Control"
+  | "Cleaner"
+  | "Gardener & Landscaper";
 
 export type ArtisanRole = "Staff" | "Student";
 
