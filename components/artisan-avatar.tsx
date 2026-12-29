@@ -25,7 +25,7 @@ export function ArtisanAvatar({
         alt={`Portrait of ${name}`}
         className="size-full object-cover"
         fallback={
-          <div className="grid size-full place-items-center bg-brand-100 font-display text-lg font-bold text-brand-800">
+          <div className="grid size-full place-items-center bg-azure-200 font-display text-lg font-bold text-navy-800">
             {initials(name)}
           </div>
         }

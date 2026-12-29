@@ -79,7 +79,7 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
                     checked={availableToday}
                     onChange={(e) => setAvailableToday(e.target.checked)}
                   />
-                  <span className="h-6 w-11 rounded-sm bg-ink-200 transition peer-checked:bg-brand-600 peer-focus-visible:ring-2 peer-focus-visible:ring-brand-300" />
+                  <span className="h-6 w-11 rounded-sm bg-ink-200 transition peer-checked:bg-navy-600 peer-focus-visible:ring-2 peer-focus-visible:ring-azure-300" />
                   <span className="absolute left-0.5 top-0.5 size-5 rounded-sm bg-white shadow transition peer-checked:translate-x-5" />
                 </span>
               </label>
@@ -93,7 +93,7 @@ export function ArtisanDirectory({ artisans }: { artisans: Artisan[] }) {
           {visible.length} artisan{visible.length === 1 ? "" : "s"} found
         </h2>
         {activeFilters > 0 && (
-          <button type="button" onClick={reset} className="btn-ghost !px-2 text-brand-700">
+          <button type="button" onClick={reset} className="btn-ghost !px-2 text-navy-700">
             Clear filters ({activeFilters})
           </button>
         )}

@@ -130,7 +130,7 @@
   }
 
   .eyebrow {
-    @apply text-xs font-bold uppercase tracking-[0.18em] text-brand-700;
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-navy-700;
   }
 
   .tag {

@@ -147,7 +147,7 @@ export function AdminDashboard() {
                   <td className="px-4 py-3"><VerifiedBadge role={a.role} /></td>
                   <td className="px-4 py-3 text-ink-600">{a.zone}</td>
                   <td className="px-4 py-3">
-                    <span className={"rounded-sm px-2.5 py-1 text-xs font-semibold " + (a.status === "active" ? "bg-brand-50 text-brand-800" : "bg-red-50 text-red-700")}>
+                    <span className={"rounded-sm px-2.5 py-1 text-xs font-semibold " + (a.status === "active" ? "bg-azure-100 text-navy-800" : "bg-red-50 text-red-700")}>
                       {a.status === "active" ? "Active" : "Suspended"}
                     </span>
                   </td>
@@ -176,7 +176,7 @@ export function AdminDashboard() {
 function SummaryCard({ icon, label, value }: { icon: React.ReactNode; label: string; value: number }) {
   return (
     <div className="card flex items-center gap-4 p-5">
-      <span className="grid size-11 place-items-center rounded-sm bg-brand-50 text-brand-700">{icon}</span>
+      <span className="grid size-11 place-items-center rounded-sm bg-azure-100 text-navy-700">{icon}</span>
       <div>
         <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">{label}</p>
         <p className="font-display text-2xl font-bold text-ink-950">{value}</p>
