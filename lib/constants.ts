@@ -24,7 +24,6 @@ export const TRADE_CATEGORIES: TradeCategory[] = [
   "Borehole & Pump Installer",
   "Septic Tank Builder",
   "CCTV & Security Installer",
-  "Estate Caretaker",
   "Fumigation & Pest Control",
   "Cleaner",
   "Gardener & Landscaper",
@@ -34,7 +33,6 @@ export const TRADE_CATEGORIES: TradeCategory[] = [
   "Tree Surgeon",
   "General Maintenance Technician",
   "Fire Safety Technician",
-  "Lift & Elevator Technician",
 ];
 
 export const CAMPUS_ZONES: string[] = [

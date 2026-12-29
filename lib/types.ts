@@ -25,7 +25,6 @@ export type TradeCategory =
   | "Borehole & Pump Installer"
   | "Septic Tank Builder"
   | "CCTV & Security Installer"
-  | "Estate Caretaker"
   | "Fumigation & Pest Control"
   | "Cleaner"
   | "Gardener & Landscaper"
@@ -34,8 +33,7 @@ export type TradeCategory =
   | "Drain Unblocker"
   | "Tree Surgeon"
   | "General Maintenance Technician"
-  | "Fire Safety Technician"
-  | "Lift & Elevator Technician";
+  | "Fire Safety Technician";
 
 export type ArtisanRole = "Staff" | "Student";
 
