@@ -1,4 +1,5 @@
 import type { Application, Artisan, TradeCategory } from "./types";
+import { artisanProfiles, reviewsFrom } from "./profiles";
 
 const slug = (trade: TradeCategory) =>
   trade.toLowerCase().replace(/\s+/g, "-");
@@ -12,7 +13,7 @@ function portfolio(trade: TradeCategory, campus: number): string[] {
   ];
 }
 
-export const seedArtisans: Artisan[] = [
+const baseArtisans: Omit<Artisan, "about" | "projects">[] = [
   {
     id: "chinedu-okafor",
     name: "Chinedu Okafor",
@@ -769,6 +770,27 @@ export const seedArtisans: Artisan[] = [
     joinedAt: "2025-02-25",
   },
 ];
+
+/** Merge profile details (about, projects, reviews) into each seed artisan. */
+function withProfile(a: Omit<Artisan, "about" | "projects">): Artisan {
+  const p = artisanProfiles[a.id];
+  if (!p) return { ...a, about: [a.bio], projects: [] };
+  const addReviews = a.reviews.length === 0 && !!p.reviews;
+  const reviews = addReviews ? reviewsFrom(p.reviews!, a.id.length) : a.reviews;
+  const rating = addReviews
+    ? Math.round((reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length) * 10) / 10
+    : a.rating;
+  return {
+    ...a,
+    about: p.about,
+    projects: p.projects,
+    reviews,
+    rating,
+    reviewsCount: addReviews ? reviews.length : a.reviewsCount,
+  };
+}
+
+export const seedArtisans: Artisan[] = baseArtisans.map(withProfile);
 
 export const seedApplications: Application[] = [
   {

@@ -43,6 +43,8 @@ export function AdminDashboard() {
         bio: app.bio,
         workingHours: "To be confirmed",
         portfolio: [],
+        about: [app.bio],
+        projects: [],
         reviews: [],
         joinedAt: new Date().toISOString().slice(0, 10),
       };
