@@ -59,8 +59,12 @@ export default async function ArtisanProfilePage({ params }: Props) {
 
           {/* About + details */}
           <section aria-labelledby="about" className="space-y-4">
-            <h2 id="about" className="font-display text-2xl font-semibold text-navy-800">About</h2>
-            <p className="max-w-prose leading-relaxed text-ink-700">{artisan.bio}</p>
+            <h2 id="about" className="font-display text-2xl font-semibold text-navy-800">About me</h2>
+            <div className="max-w-prose space-y-3 leading-relaxed text-ink-700">
+              {artisan.about.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+              ))}
+            </div>
             <dl className="grid gap-4 sm:grid-cols-3">
               <div className="card p-5">
                 <dt className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-ink-500">
@@ -91,7 +95,7 @@ export default async function ArtisanProfilePage({ params }: Props) {
           {/* Portfolio */}
           <section aria-labelledby="portfolio" className="space-y-4">
             <h2 id="portfolio" className="font-display text-2xl font-semibold text-navy-800">Portfolio</h2>
-            <PortfolioGallery images={artisan.portfolio} name={artisan.name} />
+            <PortfolioGallery projects={artisan.projects} images={artisan.portfolio} name={artisan.name} />
           </section>
 
           {/* Reviews */}
@@ -106,7 +110,10 @@ export default async function ArtisanProfilePage({ params }: Props) {
                 {artisan.reviews.map((r) => (
                   <li key={r.id} className="card p-5">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="font-semibold text-ink-900">{r.author}</p>
+                      <div className="min-w-0">
+                        <p className="font-semibold text-ink-900">{r.author}</p>
+                        {r.job && <p className="text-xs text-ink-500">{r.job}</p>}
+                      </div>
                       <span className="text-xs text-ink-500">{formatDate(r.date)}</span>
                     </div>
                     <div className="mt-1 flex gap-0.5" aria-label={`${r.rating} out of 5 stars`}>

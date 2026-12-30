@@ -45,8 +45,17 @@ export interface Review {
   id: string;
   author: string;
   rating: number; // 1–5
+  /** Short job label, e.g. "Office floor tiling". */
+  job?: string;
   comment: string;
   date: string; // ISO date
+}
+
+export interface PortfolioProject {
+  title: string;
+  place: string;
+  year: string;
+  detail: string;
 }
 
 export interface Artisan {
@@ -72,7 +81,12 @@ export interface Artisan {
   photo: string;
   bio: string;
   workingHours: string;
+  /** Portfolio photo paths (optional; projects without a photo show a placeholder). */
   portfolio: string[];
+  /** "About me" paragraphs. */
+  about: string[];
+  /** Portfolio projects with place, year and detail. */
+  projects: PortfolioProject[];
   reviews: Review[];
   joinedAt: string; // ISO date
 }
